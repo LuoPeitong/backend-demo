@@ -1,0 +1,41 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse / Spring Tool Suite
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# Visual Studio Code
+.vscode/
+
+# Logs and temporary files
+*.log
+logs/
+*.bak
+*.pid
+*.pid.*
+*.swp
+*~
+
+# Local environment and machine-specific configuration
+.env
+.env.*
+!.env.example
+application-local.*
+application-*.local.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
