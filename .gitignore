@@ -34,6 +34,9 @@ logs/
 !.env.example
 application-local.*
 application-*.local.*
+/config/application-local.yml
+/config/application-test.yml
+/config/application-prod.yml
 
 # Operating system files
 .DS_Store

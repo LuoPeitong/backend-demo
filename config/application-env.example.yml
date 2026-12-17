@@ -1,0 +1,25 @@
+# Spring Boot environment configuration template.
+#
+# Copy this file to one of these paths and edit the copied file:
+#   config/application-local.yml       local development
+#   config/application-test.yml        test environment
+#   config/application-prod.yml        production environment
+#
+# The three copied files are ignored by Git. Keep this template in Git.
+# Select an environment with SPRING_PROFILES_ACTIVE; local is the default.
+#
+# Examples:
+#   local: address 127.0.0.1, application logging DEBUG
+#   test:  address 0.0.0.0,   application logging INFO
+#   prod:  address 0.0.0.0,   application logging INFO
+#
+# Never put plaintext passwords or private keys in a tracked file.
+
+server:
+  address: 0.0.0.0
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.example.restservice: INFO

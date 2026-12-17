@@ -1,0 +1,14 @@
+# Common configuration shared by every environment.
+# Environment-specific values belong in config/application-{profile}.yml.
+spring:
+  application:
+    name: rest-service
+  profiles:
+    active: "${SPRING_PROFILES_ACTIVE:local}"
+
+server:
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
